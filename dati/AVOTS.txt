@@ -1,0 +1,7 @@
+Datu kopa: Adult (Census Income), fails adult.data
+Avots: UCI Machine Learning Repository
+Tiešā lejupielādes saite: https://archive.ics.uci.edu/ml/machine-learning-databases/adult/adult.data
+Apraksts un licence: https://archive.ics.uci.edu/dataset/2/adult
+Lejupielādes datums: 2026-11-27
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Citāts: Becker, B. & Kohavi, R. (1996). Adult [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5XW20.
